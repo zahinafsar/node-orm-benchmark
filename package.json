@@ -1,0 +1,24 @@
+{
+  "name": "supabase-vs-prisma",
+  "private": true,
+  "scripts": {
+    "generate": "DATABASE_URL=postgresql://postgres:db_password@127.0.0.1:5432/lr npx prisma generate --schema=./prisma",
+    "server": "npx tsx server.ts",
+    "bench": "npx tsx bench.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.2.1",
+    "@supabase/postgrest-js": "^1.18.0",
+    "drizzle-orm": "^0.45.2",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "postgres": "^3.4.9",
+    "prisma": "^6.2.1",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.0.0"
+  }
+}
